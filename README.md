@@ -22,5 +22,5 @@ Developed my first interactive Power BI dashboard to analyze business sales and 
 Power BI | DAX | Data Cleaning | Data Transformation | Data Analysis | Data Visualization | Dashboard Development
 
 ## 📸 Dashboard Preview
-![Sales and Profit Dashboard](https://github.com/Gowtham8101/Powerbi_1st_project/blob/main/sales%20analysis%20.png)
+![Sales and Profit Dashboard](https://github.com/Gowtham8101/Powerbi_1st_project/blob/main/sales%20analysis%20dashboard.png)
 
